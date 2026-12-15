@@ -1,8 +1,38 @@
 # NetScope
 
-## Overview
+![Python](https://img.shields.io/badge/Python-3.11%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
-NetScope is a compact Python command-line toolkit for network diagnostics and defensive security checks.
+A compact Python command-line toolkit for network diagnostics and authorized defensive checks. Developed by [wqzx0](https://github.com/wqzx0).
+
+## Features
+
+- TCP port checks and optional service banners
+- DNS and reverse DNS, HTTP status and security headers
+- TLS certificates, ping, traceroute and network information
+- Subnet calculations and text/JSON exports
+
+## Quick start
+
+Requires Python 3.11+; standard library only. Ping and traceroute also depend on platform utilities.
+
+```bash
+git clone https://github.com/wqzx0/NetScope.git
+cd NetScope
+```
+
+## Usage
+
+```bash
+python main.py dns example.com
+python main.py ssl example.com
+python main.py headers https://example.com
+python main.py subnet 192.168.1.0/24
+python main.py --help
+```
+
+## Limitations and responsible use
+
+For educational and authorized defensive use only. This is a focused utility, not a replacement for a comprehensive security review. Results depend on network conditions, operating-system permissions and firewalls. Protect exported network information.
 
 ## Preview
 
@@ -12,41 +42,4 @@ NetScope is a compact Python command-line toolkit for network diagnostics and de
 
 Screenshots by @wxwreak.
 
-## Features
-
-- TCP port scanning and optional banner grabbing
-- DNS and reverse-DNS lookup
-- HTTP status and security-header analysis
-- TLS certificate inspection
-- Ping, traceroute, subnet, and local-network helpers
-- JSON and text result export
-
-## Requirements
-
-Python 3.11 or newer. NetScope uses the Python standard library; ping and traceroute features also depend on platform utilities.
-
-## Running
-
-```bash
-python main.py scan example.com
-python main.py dns example.com
-python main.py ssl example.com
-python main.py headers https://example.com
-python main.py subnet 192.168.1.0/24
-```
-
-## Configuration
-
-Use command-line options for ports, output paths, formats, verbosity, and color behavior. Run `python main.py --help` for the complete command list.
-
-## Security
-
-Scan only authorized targets and protect exported results, which can reveal network and service details.
-
-## Limitations
-
-ICMP, traceroute, banner collection, and port results can be affected by operating-system permissions, firewalls, proxies, and rate limits.
-
-## Disclaimer
-
-For diagnostics, education, and authorized defensive assessment only.
+[MIT License](LICENSE)
