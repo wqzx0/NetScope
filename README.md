@@ -1,6 +1,6 @@
 # NetScope
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
 A compact Python command-line toolkit for network diagnostics and authorized defensive checks. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -13,7 +13,9 @@ A compact Python command-line toolkit for network diagnostics and authorized def
 
 ## Quick start
 
-Requires Python 3.11+; standard library only. Ping and traceroute also depend on platform utilities.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+; standard library only. Ping and traceroute also depend on platform utilities.
 
 ```bash
 git clone https://github.com/wqzx0/NetScope.git
