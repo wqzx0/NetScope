@@ -38,6 +38,6 @@ For educational and authorized defensive use only. This is a focused utility, no
 
 ## Preview
 
-![NetScope command help and TCP port scan results in Windows PowerShell](assets/screenshots/preview.webp)
+![NetScope command help and TCP port scan results in Windows PowerShell](assets/screenshots/netscope-cli.webp)
 
 [MIT License](LICENSE)
