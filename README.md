@@ -13,7 +13,7 @@ A compact Python command-line toolkit for network diagnostics and authorized def
 
 ## Quick start
 
-Recommended interpreter: Python 3.15.3 (`.python-version`).
+Recommended interpreter: Python 3.15.3.
 
 Requires Python 3.15+; standard library only. Ping and traceroute also depend on platform utilities.
 
@@ -38,10 +38,6 @@ For educational and authorized defensive use only. This is a focused utility, no
 
 ## Preview
 
-![NetScope command overview](assets/screenshots/help.png)
-
-![NetScope TCP port scan output](assets/screenshots/scan.png)
-
-Screenshots by @wxwreak.
+![NetScope command help and TCP port scan results in Windows PowerShell](assets/screenshots/preview.webp)
 
 [MIT License](LICENSE)
