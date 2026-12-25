@@ -56,7 +56,3 @@ python main.py subnet 192.168.1.0/24 -o subnet.txt --format txt
 
 > [!NOTE]
 > Only test systems you own or have permission to assess. Firewalls and network conditions can affect results. Review reports for private addresses and hostnames before sharing them.
-
----
-
-Maintained by [wqzx0](https://github.com/wqzx0) · [MIT License](LICENSE)
