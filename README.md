@@ -1,43 +1,62 @@
-# NetScope
+<h1 align="center">NetScope</h1>
 
-![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+<p align="center">Network diagnostics from the command line, built with the Python standard library.</p>
 
-A compact Python command-line toolkit for network diagnostics and authorized defensive checks. Developed by [wqzx0](https://github.com/wqzx0).
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#commands">Commands</a> ·
+  <a href="#export-results">Export results</a> ·
+  <a href="LICENSE">MIT license</a>
+</p>
 
-## Features
-
-- TCP port checks and optional service banners
-- DNS and reverse DNS, HTTP status and security headers
-- TLS certificates, ping, traceroute and network information
-- Subnet calculations and text/JSON exports
+![NetScope help and sample results in Windows PowerShell](assets/screenshots/netscope-cli.webp)
 
 ## Quick start
 
-Recommended interpreter: Python 3.15.3.
-
-Requires Python 3.15+; standard library only. Ping and traceroute also depend on platform utilities.
+Use Python 3.15 or later. No pip packages are required.
 
 ```bash
 git clone https://github.com/wqzx0/NetScope.git
 cd NetScope
+python main.py subnet 192.168.1.0/24
 ```
 
-## Usage
+This first command runs offline. For this network, you should see **256 addresses** and **254 usable hosts**, from `192.168.1.1` through `192.168.1.254`.
+
+If your system uses `python3` or the Windows `py` launcher, substitute it for `python` in the examples.
+
+## Commands
+
+Run `python main.py --help` for the full list or add `--help` after a command to see its options.
+
+| Task | Command |
+| --- | --- |
+| Show local network details | `python main.py local` |
+| Look up your public IP via ipify | `python main.py public-ip` |
+| Calculate a subnet range | `python main.py subnet 192.168.1.0/24` |
+| Resolve a hostname | `python main.py dns example.com` |
+| Look up a hostname by IP | `python main.py rdns 127.0.0.1` |
+| Check an HTTP response | `python main.py http https://example.com` |
+| Review HTTP security headers | `python main.py headers https://example.com` |
+| Inspect a TLS certificate | `python main.py ssl example.com` |
+| Test local connectivity | `python main.py ping 127.0.0.1 -c 3` |
+| Trace a network route | `python main.py trace <host>` |
+| Check TCP ports and optional service banners | `python main.py scan --help` |
+
+The `ping` and `trace` commands call system utilities. For route tracing, NetScope uses `tracert` on Windows and `traceroute` on other platforms.
+
+## Export results
+
+Use `-o` or `--output` to save a report. JSON is the default even if the filename ends in `.txt`. Choose `--format txt` for plain text.
 
 ```bash
-python main.py dns example.com
-python main.py ssl example.com
-python main.py headers https://example.com
-python main.py subnet 192.168.1.0/24
-python main.py --help
+python main.py subnet 192.168.1.0/24 -o subnet.json
+python main.py subnet 192.168.1.0/24 -o subnet.txt --format txt
 ```
 
-## Limitations and responsible use
+> [!NOTE]
+> Only test systems you own or have permission to assess. Firewalls and network conditions can affect results. Review reports for private addresses and hostnames before sharing them.
 
-For educational and authorized defensive use only. This is a focused utility, not a replacement for a comprehensive security review. Results depend on network conditions, operating-system permissions and firewalls. Protect exported network information.
+---
 
-## Preview
-
-![NetScope command help and TCP port scan results in Windows PowerShell](assets/screenshots/netscope-cli.webp)
-
-[MIT License](LICENSE)
+Maintained by [wqzx0](https://github.com/wqzx0) · [MIT License](LICENSE)
