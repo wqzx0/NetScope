@@ -1,6 +1,8 @@
 <h1 align="center">NetScope</h1>
 
-<p align="center">Network diagnostics from the command line, built with the Python standard library.</p>
+<p align="center">Run network diagnostics using only the Python standard library.</p>
+
+<p align="center">Python 3.15+ · CLI · <a href="https://github.com/wqzx0">WQZX</a></p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
@@ -9,7 +11,7 @@
   <a href="LICENSE">MIT license</a>
 </p>
 
-![NetScope help and sample results in Windows PowerShell](assets/screenshots/netscope-cli.webp)
+<p align="center"><img src="assets/screenshots/netscope-cli.webp" alt="NetScope help and sample results in Windows PowerShell"></p>
 
 ## Quick start
 
